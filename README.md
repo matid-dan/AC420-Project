@@ -115,7 +115,7 @@ Before running, open `app.py` and set `SEC_USER_AGENT` to your name and e-mail. 
 
 ## AI attribution
 
-**Claude (Anthropic)** generated the first draft of the app code (the Streamlit layout, SEC EDGAR download functions, and the Modified Jones estimation and scoring) and helped draft documentation. Our team chose the research question and model, reviewed and tested the code, and checked the methodology against the original papers. *(Edit this so it accurately describes what each team member did.)*
+**Claude (Anthropic)** generated the first draft of the app code (the Streamlit layout, SEC EDGAR download functions, and the Modified Jones estimation and scoring) and helped draft documentation. Our team chose the research question and model, reviewed and tested the code, and checked the methodology against the original papers. 
 
 ## Built with
 
