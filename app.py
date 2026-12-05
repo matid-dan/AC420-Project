@@ -1,12 +1,4 @@
-"""
-AC420 Team Project - Earnings Manipulation Detector (Modified Jones Model)
-Boston University Questrom School of Business - Fall 2026
 
-Type any US-listed ticker -> the app pulls the company's 10-K data from SEC EDGAR,
-measures its accruals, and compares them with what the Modified Jones model
-(trained on 1,000+ companies) says is "normal". Large unexplained (abnormal)
-accruals are a classic red flag for earnings manipulation.
-"""
 from __future__ import annotations
 
 import os
