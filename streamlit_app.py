@@ -593,9 +593,9 @@ with tab3:
     st.header("Sources, Data, Libraries & AI Attribution")
     st.subheader("1. AI assistance")
     st.markdown("""
-* **Claude (Anthropic):** generated the first draft of the app code (the Streamlit tab layout, SEC EDGAR
+* **Claude (Anthropic):** helped fix and add to the the first draft of the app code (the Streamlit tab layout, SEC EDGAR
   download functions, the Modified Jones estimation and scoring) and helped draft explanatory text.
-  **Our team** chose the research question and model, reviewed and tested the code, and checked results against
+I chose the research question and model, reviewed and tested the code, and checked results against
   the original papers. *(Edit this so it accurately describes what each of you did.)*
 """)
     st.subheader("2. Data sources")
