@@ -593,10 +593,10 @@ with tab3:
     st.header("Sources, Data, Libraries & AI Attribution")
     st.subheader("1. AI assistance")
     st.markdown("""
-* **Claude (Anthropic):** helped fix and add to the the first draft of the app code (the Streamlit tab layout, SEC EDGAR
+* **Claude (Anthropic):** Helped fix and add to the the first draft of the app code (the Streamlit tab layout, SEC EDGAR
   download functions, the Modified Jones estimation and scoring) and helped draft explanatory text.
 I chose the research question and model, reviewed and tested the code, and checked results against
-  the original papers. *(Edit this so it accurately describes what each of you did.)*
+  the original papers. 
 """)
     st.subheader("2. Data sources")
     st.markdown("""
