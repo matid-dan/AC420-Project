@@ -532,12 +532,11 @@ if "YOUR_" in SEC_USER_AGENT:
     st.warning("Setup needed: put your real name and e-mail in SEC_USER_AGENT at the top of app.py. "
                "The SEC may block downloads without it.")
 
-tab1, tab2, tab3, tab4, tab5 = st.tabs([
+tab1, tab2, tab3, tab4, = st.tabs([
     "1. Company Analyzer",
-    "2. Screen 1,000+ Companies",
-    "3. App Source Code",
-    "4. Sources & AI Attribution",
-    "5. Theory & Help",
+    "2. App Source Code",
+    "3. Sources & AI Attribution",
+    "4. Theory & Help",
 ])
 
 # ==========================================
@@ -573,29 +572,10 @@ with tab1:
         except SecError as exc:
             st.error(str(exc))
 
-# ==========================================
-# TAB 2: SCREENER (1,000+ COMPANIES)
-# ==========================================
+# ==================================================================================
+# TAB 2: (A) GITHUB LINK, (B) ACTUAL STREAMLIT PYTHON CODE
+# ==================================================================================
 with tab2:
-    st.header("Screen 1,000+ companies at once")
-    st.markdown("Runs the Modified Jones model on **every US company** with complete 10-K data for the latest "
-                "fiscal year and ranks them by abnormal accruals. Companies at the top have the biggest gap "
-                "between reported earnings and what their business activity explains.")
-    if st.button("Run the screener", type="primary"):
-        st.session_state["screener_on"] = True
-    if st.session_state.get("screener_on"):
-        try:
-            with st.spinner("Training the model on 1,000+ companies (first run only, about 30-60 seconds)..."):
-                model, sample = get_model()
-            show_screener(model, sample)
-            show_model_details(model)
-        except SecError as exc:
-            st.error(str(exc))
-
-# ==================================================================================
-# TAB 3: (A) GITHUB LINK, (B) ACTUAL STREAMLIT PYTHON CODE
-# ==================================================================================
-with tab3:
     st.header("Full Application Source Code")
     st.markdown(f"🔗 **GitHub repository:** [{GITHUB_URL}]({GITHUB_URL})")
     st.info("Below is the Python code powering this app, read directly from the file deployed from our GitHub "
@@ -607,9 +587,9 @@ with tab3:
         st.error(f"Could not read source file automatically: {e}")
 
 # ==========================================
-# TAB 4: CODE SOURCES & ATTRIBUTION
+# TAB 3: CODE SOURCES & ATTRIBUTION
 # ==========================================
-with tab4:
+with tab3:
     st.header("Sources, Data, Libraries & AI Attribution")
     st.subheader("1. AI assistance")
     st.markdown("""
@@ -647,9 +627,9 @@ with tab4:
 """)
 
 # ==========================================
-# TAB 5: THEORY & HELP PAGE
+# TAB 4: THEORY & HELP PAGE
 # ==========================================
-with tab5:
+with tab4:
     st.header("How the Detector Works and How to Use It")
 
     st.subheader("The 30-second version")
