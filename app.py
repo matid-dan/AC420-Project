@@ -22,10 +22,9 @@ import jones_core as jc
 # EDIT THESE BEFORE YOU DEPLOY
 # =====================================================================
 APP_TITLE = "Earnings Manipulation Detector"
-TEAM = "Mathias Daniel & PARTNER NAME"
+TEAM = "Mathias Daniel"
 GITHUB_URL = "https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME"
-COLAB_URL = ""  # paste your shared Colab training-notebook link here (leave "" if you did not use Colab)
-SEC_USER_AGENT = "Mathias Daniel YOUR_BU_EMAIL@bu.edu"  # the SEC requires your name + a real e-mail
+SEC_USER_AGENT = "Mathias Daniel matid@bu.edu"  # the SEC requires your name + a real e-mail
 # =====================================================================
 
 BASE_DIR = Path(__file__).parent
