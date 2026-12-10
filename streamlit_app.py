@@ -17,12 +17,10 @@ import requests
 import streamlit as st
 
 # =====================================================================
-# EDIT THESE BEFORE YOU DEPLOY
 # =====================================================================
 APP_TITLE = "Earnings Manipulation Detector"
-TEAM = "Mathias Daniel & PARTNER NAME"
-GITHUB_URL = "https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME"
-SEC_USER_AGENT = "Mathias Daniel YOUR_BU_EMAIL@bu.edu"  # SEC requires your real name + e-mail
+TEAM = "Mathias Daniel"
+SEC_USER_AGENT = "Mathias Daniel matidL@bu.edu"  
 # =====================================================================
 
 st.set_page_config(page_title=APP_TITLE, page_icon="🔎", layout="wide")
