@@ -20,7 +20,8 @@ import streamlit as st
 # =====================================================================
 APP_TITLE = "Earnings Manipulation Detector"
 TEAM = "Mathias Daniel"
-SEC_USER_AGENT = "Mathias Daniel matidL@bu.edu"  
+SEC_USER_AGENT = "Mathias Daniel matidL@bu.edu"
+GITHUB_URL = "https://github.com/matid-dan/AC420-Project"
 # =====================================================================
 
 st.set_page_config(page_title=APP_TITLE, page_icon="🔎", layout="wide")
@@ -575,7 +576,7 @@ with tab1:
 # ==================================================================================
 with tab2:
     st.header("Full Application Source Code")
-    st.markdown(f"🔗 **GitHub repository:** [{https://github.com/matid-dan/AC420-ProjectL}]({https://github.com/matid-dan/AC420-Project})")
+    st.markdown(f"🔗 **GitHub repository:** [{GITHUB_URL}]({GITHUB_URL})")
     st.info("Below is the Python code powering this app, read directly from the file deployed from our GitHub "
             "repository, so it always matches the running version.")
     try:
