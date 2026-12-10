@@ -575,7 +575,7 @@ with tab1:
 # ==================================================================================
 with tab2:
     st.header("Full Application Source Code")
-    st.markdown(f"🔗 **GitHub repository:** [{GITHUB_URL}]({GITHUB_URL})")
+    st.markdown(f"🔗 **GitHub repository:** [{https://github.com/matid-dan/AC420-ProjectL}]({https://github.com/matid-dan/AC420-Project})")
     st.info("Below is the Python code powering this app, read directly from the file deployed from our GitHub "
             "repository, so it always matches the running version.")
     try:
